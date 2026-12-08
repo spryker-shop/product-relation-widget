@@ -1,9 +1,8 @@
 {% extends template('widget') %}
 
-{# itemListId, itemListName - identify the list for the traceable events, e.g. GA4 view_item_list; the list has no visible title. #}
 {% define data = {
     products: [],
-    isNewCarouselRenderingEnabled: false,
+    isNewCarouselRenderingEnabled: globalState.getByName('isNewCarouselRenderingEnabled') ?? false,
     itemListId: null,
     itemListName: null,
 } %}
